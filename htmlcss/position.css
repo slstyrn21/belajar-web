@@ -1,0 +1,53 @@
+.satu {
+    display: flex;
+    font-size: 50px;
+    color: white;
+    background-color: rgb(255, 166, 0);
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    /* left: 100px;
+    bottom: 100px; */
+}
+
+.dua {
+    display: flex;
+    font-size: 50px;
+    color: white;
+    background-color: rgb(47, 102, 255);
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 100px;
+    bottom: 100px;
+    /* top: 100%;
+    left: 100%; */
+}
+
+.tiga {
+    display: flex;
+    font-size: 50px;
+    color: white;
+    background-color: rgb(255, 0, 85);
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    border: 2px solid black;
+    width: 600px;
+    height: 600px;
+    position: relative;
+}
+
+body{
+    text-align: center;
+}

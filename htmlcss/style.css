@@ -1,0 +1,31 @@
+div {
+    color: yellow;
+    background-color: black;
+    width: 400px;
+    /* height: auto; */
+}
+p{
+    font-family : Helvetica ;
+    line-height : 2.00 em;
+    font-size : 20px;
+    color: orange;
+}
+h2 {
+    font-family : sans;
+    color: rgb(10, 8, 8);
+}
+ul {
+    list-style-type: square;
+}
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 10px;
+}
+/* input:invalid {
+  border: 2px dashed red;
+}
+
+input:valid {
+  border: 2px solid black;
+} */

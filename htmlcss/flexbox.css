@@ -1,0 +1,42 @@
+div {
+    border: 1px solid black;
+}
+
+.container {
+    display: flex;
+    border-color: red;
+    height: 100px;
+    justify-content: center; /*center secara horizontal */
+    align-items: center; /*center secara vertical */
+}
+
+.container div:hover {
+    background-color: brown;
+    cursor: pointer;
+}
+
+.home {
+    border-color: blue;
+}
+
+.container-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, auto));
+    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+    /* grid-template-columns: repeat(3, 100px); */
+    /* grid-template-columns: auto 1fr auto; */
+    column-gap: 10px;
+    row-gap: 10px;
+    justify-items: center; /* horizontal center tiap cell */
+    align-items: center;
+}
+
+.container-grid div {
+    border: 1px solid green;
+    min-height: 100px;
+    width: 100%;
+    text-align: center;      /* isi teks horizontal center */
+    display: flex;           /* isi vertikal center */
+    align-items: center;     /* vertikal tengah */
+    justify-content: center; /* horizontal tengah */
+}
